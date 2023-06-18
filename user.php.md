@@ -1,3 +1,5 @@
+<h3>This is an example wiki page. Any other wiki page should look (at least a bit) like this.</h3>
+
 The provided code snippet is written in PHP and HTML. It performs the following tasks:
 
 1. Initializes the session and includes a Web Application Firewall (WAF) for security. It also requires configuration files and a "keepmeloggedin.php" file for login functionality.
